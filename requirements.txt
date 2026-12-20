@@ -1,0 +1,7 @@
+# Dust Python dependencies
+# Python 3.10+ required
+# To install use: pip install -r requirements.txt
+
+pymobiledevice3>=4.0     # iPhone pairing, photo copy, erase, supervision, profile install
+cryptography>=42.0       # supervision key + certificate, password-protected .p12
+questionary>=2.0         # terminal menus and checkboxes
